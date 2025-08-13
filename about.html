@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous" />
+  <style>
+    .accordion {
+      margin-top: 30px;
+    }
+    .stand{
+      text-align: center;
+      font-size:x-large;
+    }
+    #hero{
+      background-image: url("shoe\ 2.jpg");
+      background-position:left;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+    a{
+      text-decoration: none;
+      color: whitesmoke;
+      border-color: black;
+    }
+    #but{
+      border: none;
+    }
+    #but:hover{
+      background-color: black;
+    }
+    #blue{
+      color:whitesmoke;
+      font-size: 200px;
+      background-color:black;
+      opacity: 60%;
+      margin-top: 35px;
+    }
+    #story{
+      width: 70%;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="first-removebg-preview.png" alt="" height="50px" />
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="middle">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="products.html" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Products
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="Fashion.html">Fashion Sneakers</a></li>
+              <li><a class="dropdown-item" href="sport.html">Sport Sneakers</a></li>
+              <li></li>
+              <li><a class="dropdown-item" href="slides.html">Slides</a></li>
+              <li><a class="dropdown-item" href="corporate.html">Corporate Shoes</a></li>
+              <li></li>
+              <li>
+                <hr class="dropdown-divider" />
+              </li>
+
+          </li>
+        </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact Us</a>
+          </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="bg-dark text-secondary px-4 py-5 text-center" id="hero">
+    <div class="py-5">
+      <h1 class="display-5 fw-bold text-white" id="light">Redefining Footwear for the Modern Gentleman</h1>
+      <div class="col-lg-6 mx-auto">
+        <p class="fs-5 mb-4" id="blue">At AJ Collections, we craft more than shoes — we create timeless statements of style,
+          confidence, and sophistication for men who value the finer things in life.</p>
+        <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+          <button type="button" class="btn btn-outline-info btn-lg px-4 me-sm-3 fw-bold" id="but"><a href="#story">Explore Our
+              Story</a></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="accordion" id="accordionPanelsStayOpenExample">
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+          data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true" aria-controls="panelsStayOpen-collapseOne">
+          WHO WE ARE
+        </button>
+      </h2>
+      <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show">
+        <div class="accordion-body">
+          <strong>At AJ Collections,</strong> we believe that the right pair of shoes speaks volumes about a man. Our
+          brand was born out of a passion for delivering footwear that exudes class, comfort, and distinction.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+          data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false" aria-controls="panelsStayOpen-collapseTwo">
+          OUR PHILOSOPHY
+        </button>
+      </h2>
+      <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse">
+        <div class="accordion-body">
+          We curate footwear that blends contemporary design with timeless appeal — each pair selected to embody
+          quality, durability, and effortless elegance. From versatile sneakers to polished corporate shoes, our
+          collections are crafted for men who appreciate the finer details.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+          data-bs-target="#panelsStayOpen-collapseThree" aria-expanded="false"
+          aria-controls="panelsStayOpen-collapseThree">
+          OUR PROMISE
+        </button>
+      </h2>
+      <div id="panelsStayOpen-collapseThree" class="accordion-collapse collapse">
+        <div class="accordion-body">
+          Luxury is not just a look — it’s an experience. With AJ Collections, you enjoy <strong>exceptional service,
+            premium materials, and footwear that stands the test of time.</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container col-xxl-8 px-4 py-5" id="story">
+    <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+      <div class="col-10 col-sm-8 col-lg-6"> <img src="abcd.jpg" class="d-block mx-lg-auto img-fluid"
+          alt="Bootstrap Themes" width="700" loading="lazy" height="50px"> </div>
+      <div class="col-lg-6">
+        <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">OUR STORY</h1>
+        <p class="lead">What began as a passion for quality footwear has grown into a trusted destination for men who understand that style starts from the ground up. We believe a man’s shoes are more than an accessory — they are a statement of his taste, confidence, and ambition. More than just selling shoes, we curate an experience — one that makes every step you take feel distinguished. When you wear <strong>AJ Collections,</strong> you’re not just wearing shoes. You’re wearing confidence, craftsmanship, and a commitment to stand out for all the right reasons. <br><span class="stand"><strong> Step in. Stand out. AJ Collections.</strong></span></p>
+        
+      </div>
+    </div>
+  </div>
+
+
+  <div class="container" id="footer">
+    <footer class="py-3 my-4">
+      <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+        <li class="nav-item"><a href="index.html" class="nav-link px-2 text-body-secondary">Home</a></li>
+        <li class="nav-item"><a href="products.html" class="nav-link px-2 text-body-secondary">Pricing</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link px-2 text-body-secondary">FAQs</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link px-2 text-body-secondary">About</a></li>
+      </ul>
+      <p class="text-center text-body-secondary">© 2025 AJ Collections, Inc</p>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
